@@ -1,0 +1,14 @@
+¿Qué 2 tareas del backlog harías primero?
+La 1 y la 3.
+
+¿Por qué son las más importantes?
+Por que debo priorizar mis estudios, enfocarme en ellos y cumplir con mis items,
+ pero tampoco puedo ignorar el problema que tiene y que afecta a mi comunidad y
+ por ende tambien a mi.
+
+ ¿Qué significa para ti que una tarea esté “terminada”?
+ Que he cumplido con un deber y he culminado una meta.
+
+ DEFINICIÓN: 
+ Un ítem está "Terminado" cuando funciona, ha sido aprobado y está registrado en Git.
+

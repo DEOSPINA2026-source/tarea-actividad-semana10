@@ -1,0 +1,14 @@
+¿Qué evento activa el flujo?
+El evento que activa el flujo es la recepción de un mensaje entrante en Telegram,
+a través del Telegram Trigger configurado para escuchar en un chat específico.
+
+¿Qué mensaje se enviaría a Telegram?
+El mensaje que se enviaría a Telegram depende de la configuración que se haga
+en la acción de envío dentro del flujo. En ejemplo, podrías enviar un mensaje
+fijo como "Mensaje recibido".
+
+¿Qué información no debería enviarse por seguridad?
+Por seguridad, no se debe enviar información sensible como contraseñas,
+claves secretas, datos personales (como números de identificación,
+direcciones, teléfonos), tokens de acceso, o cualquier dato que pueda
+comprometer la privacidad o la seguridad personal.

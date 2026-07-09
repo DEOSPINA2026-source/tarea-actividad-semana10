@@ -1,0 +1,12 @@
+PREGUNTA 1 
+¿Qué es un backlog en un proyecto de software?
+RESPUESTA: B
+PREGUNTA 2 
+¿Qué describe mejor una historia de usuario?
+RESPUESTA:B
+PREGUNTA 3
+¿Cuál es el propósito principal de n8n en esta semana?
+RESPUESTA:B
+PREGUNTA 4
+¿Para qué puede servir Telegram en esta semana?
+RESPUESTA: B

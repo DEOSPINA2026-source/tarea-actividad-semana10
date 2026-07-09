@@ -1,0 +1,4 @@
+1-Como estudiante debo realizar las tareas del módulo 6. (Alta prioridad)
+2-Como consejera de juventud debo garantizar escenarios para los jovenes. (prioridad media)
+3-Como ciudadana quiero regisrar la problematica que afecta a mi comunidad.(prioridad media)
+4-Como persona debo arreglarme a toda hora (Baja prioridad)
